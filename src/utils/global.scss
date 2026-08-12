@@ -1,0 +1,5 @@
+@use "./colors.scss" as *;
+@use "./theme.scss" as *;
+
+// Assuming you want to use the light theme by default
+@include theme-colors(light);

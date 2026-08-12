@@ -1,0 +1,31 @@
+@use "./colors.scss" as *;
+
+@mixin theme-colors($theme) {
+  @if $theme == "light" {
+    $primary: $light-primary;
+    $secondary: $light-secondary;
+    $black: $light-black;
+    $gray: $light-gray;
+    $gray2: $light-gray2;
+    $light-gray: $light-light-gray;
+    $light-gray2: $light-light-gray2;
+    $graywhite: $light-graywhite;
+    $graytransparent: $light-graytransparent;
+    $border: $light-border;
+    $label: $light-label;
+    $title: $light-title;
+  } @else if $theme == "dark" {
+    $primary: $dark-primary;
+    $secondary: $dark-secondary;
+    $black: $dark-black;
+    $gray: $dark-gray;
+    $gray2: $dark-gray2;
+    $light-gray: $dark-light-gray;
+    $light-gray2: $dark-light-gray2;
+    $graywhite: $dark-graywhite;
+    $graytransparent: $dark-graytransparent;
+    $border: $dark-border;
+    $label: $dark-label;
+    $title: $dark-title;
+  }
+}
